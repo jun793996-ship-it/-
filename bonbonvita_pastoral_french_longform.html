@@ -1,0 +1,747 @@
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Noto+Serif+SC:wght@300;400&display=swap');
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+.wrap{
+  background:#faf8f4;
+  font-family:'Noto Serif SC','STSong',Georgia,serif;
+  color:#2c2010;
+  width:100%;
+  max-width:540px;
+  margin:0 auto;
+  position:relative;
+}
+
+/* ═══════════ COVER ═══════════ */
+.cover{
+  background:#f0ebe0;
+  min-height:700px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  padding:72px 44px 80px;
+  position:relative;
+  overflow:hidden;
+  border-bottom:1px solid rgba(156,136,80,0.18);
+}
+.cover-deco-circle{
+  position:absolute;
+  border-radius:50%;
+  pointer-events:none;
+}
+.cover-eyebrow{
+  font-family:'Playfair Display',serif;
+  font-size:10px;
+  letter-spacing:5px;
+  color:#9c8850;
+  text-transform:uppercase;
+  margin-bottom:36px;
+}
+.cover-title{
+  font-family:'Playfair Display',serif;
+  font-style:italic;
+  font-size:54px;
+  color:#2c2010;
+  line-height:1.08;
+  text-align:center;
+  margin-bottom:20px;
+}
+.cover-rule{
+  width:56px;height:1px;
+  background:#9c8850;
+  margin:0 auto 20px;
+}
+.cover-cn{
+  font-family:'Noto Serif SC',serif;
+  font-size:13px;
+  letter-spacing:5px;
+  color:#7a6840;
+  text-align:center;
+  margin-bottom:44px;
+}
+.cover-tagline{
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+  font-size:17px;
+  color:#5a4a28;
+  text-align:center;
+  line-height:1.9;
+  max-width:300px;
+}
+.cover-stamp{
+  margin-top:52px;
+  width:72px;height:72px;
+  border:1.5px solid #9c8850;
+  border-radius:50%;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:2px;
+}
+.cover-stamp-top{font-size:8px;letter-spacing:2px;color:#9c8850;font-family:'Playfair Display',serif;}
+.cover-stamp-yr{font-size:18px;font-weight:700;color:#9c8850;font-family:'Playfair Display',serif;line-height:1;}
+.cover-stamp-bot{font-size:7px;letter-spacing:2px;color:#9c8850;font-family:'Playfair Display',serif;}
+
+/* ═══════════ SVG ILLUSTRATION BANDS ═══════════ */
+.illo-band{
+  width:100%;
+  display:block;
+  overflow:hidden;
+}
+
+/* ═══════════ SECTIONS ═══════════ */
+.sec{padding:60px 44px;position:relative;}
+.sec-cream{background:#f5f0e5;}
+.sec-sage{background:#edf0e6;}
+.sec-parchment{background:#f8f4ec;}
+
+.chap-no{
+  font-family:'Playfair Display',serif;
+  font-size:10px;
+  letter-spacing:4px;
+  color:#9c8850;
+  text-transform:uppercase;
+  margin-bottom:14px;
+}
+.chap-title-en{
+  font-family:'Playfair Display',serif;
+  font-style:italic;
+  font-size:38px;
+  color:#2c2010;
+  line-height:1.15;
+  margin-bottom:6px;
+}
+.chap-title-cn{
+  font-family:'Noto Serif SC',serif;
+  font-size:13px;
+  letter-spacing:4px;
+  color:#7a6840;
+  margin-bottom:32px;
+}
+.lead{
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+  font-size:19px;
+  color:#5a4a28;
+  line-height:1.75;
+  padding-left:16px;
+  border-left:2px solid #9c8850;
+  margin-bottom:28px;
+  border-radius:0;
+}
+.body{
+  font-family:'Noto Serif SC',serif;
+  font-size:14px;
+  line-height:2.1;
+  color:#3a2c14;
+  margin-bottom:20px;
+  letter-spacing:0.2px;
+}
+.body-sm{
+  font-family:'Noto Serif SC',serif;
+  font-size:12.5px;
+  line-height:2;
+  color:#5a4a28;
+  margin-bottom:12px;
+  letter-spacing:0.2px;
+}
+.ornament-row{
+  display:flex;align-items:center;gap:14px;
+  margin:28px 0;
+}
+.ornament-row::before,.ornament-row::after{
+  content:'';flex:1;height:0.5px;
+  background:rgba(156,136,80,0.35);
+}
+.ornament-center{
+  font-family:'Playfair Display',serif;
+  font-size:15px;color:#9c8850;
+}
+.pull-quote{
+  font-family:'Playfair Display',serif;
+  font-style:italic;
+  font-size:20px;
+  color:#9c8850;
+  text-align:center;
+  line-height:1.7;
+  padding:28px 20px;
+  position:relative;
+}
+.pull-quote::before{
+  content:'\201C';
+  font-size:72px;
+  color:rgba(156,136,80,0.13);
+  position:absolute;
+  top:4px;left:8px;
+  line-height:1;
+  font-family:'Playfair Display',serif;
+}
+.tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;}
+.tag{
+  font-family:'Noto Serif SC',serif;
+  font-size:10px;
+  letter-spacing:2px;
+  color:#7a6840;
+  border:0.5px solid rgba(156,136,80,0.45);
+  padding:4px 12px;
+}
+.feature-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:16px;
+  margin:24px 0;
+}
+.feature-card{
+  border:0.5px solid rgba(156,136,80,0.3);
+  padding:18px 16px;
+  background:rgba(250,248,244,0.6);
+}
+.feature-card-no{
+  font-family:'Playfair Display',serif;
+  font-style:italic;
+  font-size:26px;
+  color:rgba(156,136,80,0.28);
+  line-height:1;
+  margin-bottom:8px;
+}
+.feature-card-title{
+  font-family:'Noto Serif SC',serif;
+  font-size:12px;
+  font-weight:400;
+  color:#3a2c14;
+  margin-bottom:6px;
+  letter-spacing:1px;
+}
+.feature-card-body{
+  font-family:'Noto Serif SC',serif;
+  font-size:11.5px;
+  line-height:1.85;
+  color:#5a4a28;
+}
+.inline-rule{
+  width:100%;height:0.5px;
+  background:linear-gradient(to right,transparent,rgba(156,136,80,0.4),transparent);
+  margin:28px 0;
+}
+.scene-text{
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+  font-size:17px;
+  color:#4a6830;
+  text-align:center;
+  line-height:2;
+  margin:20px 0;
+}
+.life-row{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:0;
+  border:0.5px solid rgba(156,136,80,0.25);
+  margin:24px 0;
+}
+.life-cell{
+  padding:16px 18px;
+  border-right:0.5px solid rgba(156,136,80,0.2);
+  border-bottom:0.5px solid rgba(156,136,80,0.2);
+}
+.life-cell:nth-child(even){border-right:none;}
+.life-cell:nth-last-child(-n+2){border-bottom:none;}
+.life-cell-icon{font-size:18px;margin-bottom:6px;color:#9c8850;}
+.life-cell-text{
+  font-family:'Noto Serif SC',serif;
+  font-size:11.5px;
+  line-height:1.8;
+  color:#5a4a28;
+}
+
+/* ═══════════ PAPER TEXTURE FOOTER ═══════════ */
+.paper-footer{
+  background:#f0ebe0;
+  padding:64px 44px 56px;
+  text-align:center;
+  position:relative;
+  overflow:hidden;
+}
+.paper-footer::before{
+  content:'';
+  position:absolute;inset:0;
+  background-image:
+    repeating-linear-gradient(90deg,rgba(156,136,80,0.025) 0,rgba(156,136,80,0.025) 1px,transparent 1px,transparent 18px),
+    repeating-linear-gradient(0deg,rgba(156,136,80,0.025) 0,rgba(156,136,80,0.025) 1px,transparent 1px,transparent 18px);
+}
+.paper-footer-content{position:relative;z-index:1;}
+.footer-title{
+  font-family:'Playfair Display',serif;
+  font-style:italic;
+  font-size:30px;
+  color:#2c2010;
+  margin-bottom:12px;
+  line-height:1.3;
+}
+.footer-cn{
+  font-family:'Noto Serif SC',serif;
+  font-size:12px;
+  letter-spacing:5px;
+  color:#9c8850;
+  margin-bottom:36px;
+}
+.footer-body{
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+  font-size:16px;
+  color:#5a4a28;
+  line-height:2;
+  max-width:360px;
+  margin:0 auto 36px;
+}
+.footer-rule{width:36px;height:0.5px;background:#9c8850;margin:0 auto 28px;}
+.footer-sig{
+  font-family:'Playfair Display',serif;
+  font-style:italic;
+  font-size:18px;
+  color:#9c8850;
+  letter-spacing:1px;
+  margin-bottom:32px;
+}
+.footer-loc{
+  font-size:10px;
+  letter-spacing:4px;
+  color:rgba(156,136,80,0.5);
+  text-transform:uppercase;
+  font-family:'Playfair Display',serif;
+}
+
+/* paper torn edge at very bottom */
+.torn-edge{
+  width:100%;
+  height:32px;
+  position:relative;
+  overflow:hidden;
+  background:#faf8f4;
+}
+.torn-edge::before{
+  content:'';
+  position:absolute;
+  bottom:0;left:0;right:0;
+  height:32px;
+  background:#f0ebe0;
+  clip-path:polygon(
+    0% 60%, 2% 20%, 4% 55%, 6% 15%, 8% 50%, 10% 25%, 12% 60%,
+    14% 20%, 16% 55%, 18% 30%, 20% 65%, 22% 25%, 24% 50%,
+    26% 15%, 28% 55%, 30% 20%, 32% 60%, 34% 30%, 36% 65%,
+    38% 25%, 40% 55%, 42% 10%, 44% 50%, 46% 20%, 48% 60%,
+    50% 25%, 52% 55%, 54% 15%, 56% 50%, 58% 30%, 60% 65%,
+    62% 20%, 64% 55%, 66% 25%, 68% 60%, 70% 15%, 72% 50%,
+    74% 30%, 76% 65%, 78% 25%, 80% 55%, 82% 10%, 84% 50%,
+    86% 20%, 88% 60%, 90% 25%, 92% 55%, 94% 15%, 96% 50%,
+    98% 30%, 100% 60%, 100% 100%, 0% 100%
+  );
+}
+</style>
+
+<div class="wrap">
+
+<!-- ── COVER ── -->
+<div class="cover">
+  <div class="cover-deco-circle" style="width:280px;height:280px;background:rgba(156,136,80,0.07);top:-80px;right:-80px;"></div>
+  <div class="cover-deco-circle" style="width:180px;height:180px;background:rgba(74,104,48,0.06);bottom:-40px;left:-40px;"></div>
+
+  <!-- Pastoral SVG illustration: rolling hills + greenhouse + sun -->
+  <svg width="320" height="160" viewBox="0 0 320 160" style="margin-bottom:28px;display:block;">
+    <!-- sky wash -->
+    <rect x="0" y="0" width="320" height="100" fill="#ddebd4" rx="4"/>
+    <!-- sun -->
+    <circle cx="260" cy="36" r="20" fill="#f0d878" opacity="0.75"/>
+    <circle cx="260" cy="36" r="26" fill="#f0d878" opacity="0.22"/>
+    <!-- mountains far -->
+    <ellipse cx="60" cy="95" rx="90" ry="42" fill="#b8cfa8"/>
+    <ellipse cx="200" cy="90" rx="120" ry="50" fill="#a8c098"/>
+    <ellipse cx="310" cy="100" rx="70" ry="36" fill="#c4d8b0"/>
+    <!-- ground -->
+    <rect x="0" y="100" width="320" height="60" fill="#c8d8a8"/>
+    <!-- path -->
+    <path d="M140 160 Q155 120 170 160" fill="#b0c090" stroke="none"/>
+    <!-- greenhouse left -->
+    <rect x="52" y="76" width="54" height="38" fill="#c8eaf4" stroke="#fff" stroke-width="1" rx="2"/>
+    <path d="M52 76 Q79 56 106 76" fill="#b8e0f0" stroke="#fff" stroke-width="1"/>
+    <rect x="72" y="90" width="14" height="24" fill="#90c8d8" rx="1"/>
+    <line x1="79" y1="76" x2="79" y2="114" stroke="#fff" stroke-width="0.8" opacity="0.6"/>
+    <line x1="52" y1="88" x2="106" y2="88" stroke="#fff" stroke-width="0.8" opacity="0.6"/>
+    <!-- greenhouse right -->
+    <rect x="170" y="68" width="74" height="46" fill="#c8eaf4" stroke="#fff" stroke-width="1" rx="2"/>
+    <path d="M170 68 L207 50 L244 68" fill="#b8e0f0" stroke="#fff" stroke-width="1"/>
+    <rect x="197" y="86" width="18" height="28" fill="#90c8d8" rx="1"/>
+    <line x1="207" y1="68" x2="207" y2="114" stroke="#fff" stroke-width="0.8" opacity="0.6"/>
+    <line x1="170" y1="84" x2="244" y2="84" stroke="#fff" stroke-width="0.8" opacity="0.6"/>
+    <!-- trees -->
+    <ellipse cx="34" cy="96" rx="10" ry="14" fill="#5a8840"/>
+    <rect x="32" y="108" width="4" height="8" fill="#4a6830"/>
+    <ellipse cx="140" cy="92" rx="8" ry="12" fill="#4a7830"/>
+    <rect x="138" y="102" width="4" height="10" fill="#3a5820"/>
+    <ellipse cx="160" cy="94" rx="7" ry="10" fill="#5a8840"/>
+    <ellipse cx="290" cy="96" rx="9" ry="13" fill="#4a7830"/>
+    <!-- pepper plants in greenhouse -->
+    <line x1="66" y1="113" x2="66" y2="97" stroke="#5a8840" stroke-width="1"/>
+    <ellipse cx="66" cy="95" rx="4" ry="3" fill="#6a9850"/>
+    <ellipse cx="63" cy="105" rx="3" ry="2" fill="#e85030" opacity="0.8"/>
+    <line x1="91" y1="113" x2="91" y2="97" stroke="#5a8840" stroke-width="1"/>
+    <ellipse cx="91" cy="95" rx="4" ry="3" fill="#6a9850"/>
+    <ellipse cx="93" cy="106" rx="3" ry="2" fill="#f0a820" opacity="0.8"/>
+    <line x1="186" y1="113" x2="186" y2="95" stroke="#5a8840" stroke-width="1"/>
+    <ellipse cx="186" cy="93" rx="5" ry="3.5" fill="#6a9850"/>
+    <ellipse cx="183" cy="103" rx="3.5" ry="2.5" fill="#e85030" opacity="0.8"/>
+    <line x1="220" y1="113" x2="220" y2="95" stroke="#5a8840" stroke-width="1"/>
+    <ellipse cx="220" cy="93" rx="5" ry="3.5" fill="#6a9850"/>
+    <ellipse cx="222" cy="104" rx="3.5" ry="2.5" fill="#f8c820" opacity="0.8"/>
+  </svg>
+
+  <div class="cover-eyebrow">BonBonVita · Yunnan Plateau</div>
+  <div class="cover-title">La Lumière<br>du Plateau</div>
+  <div class="cover-rule"></div>
+  <div class="cover-cn">把云南高原的阳光，装进一根彩椒里</div>
+  <div class="cover-tagline">
+    不是超市货架上的配角，<br>
+    而是一根带着土地与时间气息的<br>
+    水果彩椒。
+  </div>
+  <div class="cover-stamp">
+    <div class="cover-stamp-top">YUXI</div>
+    <div class="cover-stamp-yr">云南</div>
+    <div class="cover-stamp-bot">YUNNAN</div>
+  </div>
+</div>
+
+<!-- ── CHAPTER I: 起源 ── -->
+<div class="sec sec-parchment">
+  <div class="chap-no">Chapitre I · 起源之旅</div>
+  <div class="chap-title-en">Un Voyage<br>depuis la Méditerranée</div>
+  <div class="chap-title-cn">从地中海到云南高原</div>
+
+  <div class="lead">
+    有些植物，天生为远行而生。<br>
+    有些味道，注定要翻越山海。
+  </div>
+
+  <p class="body">
+    BonBonVita的故事，是从土地开始的。很多年前，这个被称作 <em style="color:#5a8840;font-family:'Cormorant Garamond',serif;font-size:16px;">Sweet Palermo（甜芭莱姆）</em> 的长型彩椒品种，生长在欧洲地中海地区。阳光、海风与温暖气候，赋予了它天然的甜味与丰富口感。
+  </p>
+
+  <!-- Mini map illustration -->
+  <svg width="100%" viewBox="0 0 452 80" style="display:block;margin:20px 0;">
+    <rect x="0" y="0" width="452" height="80" fill="#eee8d8" rx="4"/>
+    <!-- dashed route -->
+    <path d="M80 40 C160 10 290 70 372 40" fill="none" stroke="#9c8850" stroke-width="1" stroke-dasharray="4 3" opacity="0.7"/>
+    <!-- origin dot -->
+    <circle cx="80" cy="40" r="6" fill="#9c8850" opacity="0.85"/>
+    <text x="80" y="60" text-anchor="middle" font-family="'Playfair Display',serif" font-style="italic" font-size="10" fill="#7a6840">地中海</text>
+    <!-- arrow -->
+    <polygon points="370,36 378,40 370,44" fill="#9c8850" opacity="0.7"/>
+    <!-- destination dot -->
+    <circle cx="372" cy="40" r="6" fill="#4a6830" opacity="0.85"/>
+    <text x="372" y="60" text-anchor="middle" font-family="'Playfair Display',serif" font-style="italic" font-size="10" fill="#4a6830">云南玉溪</text>
+    <!-- small plane icon via path -->
+    <text x="220" y="30" text-anchor="middle" font-size="14" fill="#9c8850" opacity="0.5" font-family="serif">✈</text>
+  </svg>
+
+  <p class="body">
+    后来，它辗转来到云南。来到海拔与日照都恰到好处的高原，来到云贵高原的阳光里。在玉溪的高科技温室中，我们试着让一种来自远方的作物，真正适应中国土地的节奏。
+  </p>
+
+  <div class="pull-quote">
+    植物不会说谎。<br>
+    光照够不够、空气是否干净、<br>水分是否平衡，<br>都会写在果实里。
+  </div>
+</div>
+
+<!-- ── SVG BAND: 温室 ── -->
+<svg class="illo-band" viewBox="0 0 540 130" preserveAspectRatio="xMidYMid slice" style="display:block;height:130px;">
+  <rect width="540" height="130" fill="#c8d8a4"/>
+  <!-- rolling ground layers -->
+  <ellipse cx="100" cy="130" rx="180" ry="60" fill="#b0c890"/>
+  <ellipse cx="400" cy="130" rx="200" ry="55" fill="#a4c080"/>
+  <ellipse cx="270" cy="128" rx="320" ry="45" fill="#bcd4a0"/>
+  <!-- greenhouse silhouette -->
+  <rect x="180" y="52" width="180" height="78" fill="#c0e8f4" opacity="0.85"/>
+  <path d="M180 52 L270 24 L360 52" fill="#a8dce8" opacity="0.85"/>
+  <!-- greenhouse grid lines -->
+  <line x1="270" y1="24" x2="270" y2="130" stroke="#fff" stroke-width="0.8" opacity="0.5"/>
+  <line x1="225" y1="38" x2="225" y2="130" stroke="#fff" stroke-width="0.6" opacity="0.4"/>
+  <line x1="315" y1="38" x2="315" y2="130" stroke="#fff" stroke-width="0.6" opacity="0.4"/>
+  <line x1="180" y1="76" x2="360" y2="76" stroke="#fff" stroke-width="0.6" opacity="0.4"/>
+  <line x1="180" y1="100" x2="360" y2="100" stroke="#fff" stroke-width="0.6" opacity="0.4"/>
+  <!-- door -->
+  <rect x="252" y="96" width="36" height="34" fill="#90c8d8" rx="1"/>
+  <!-- pepper plants inside -->
+  <line x1="210" y1="130" x2="210" y2="108" stroke="#5a8840" stroke-width="1.2"/>
+  <ellipse cx="210" cy="106" rx="7" ry="4.5" fill="#6a9850"/>
+  <ellipse cx="206" cy="116" rx="5" ry="3" fill="#e84828"/>
+  <line x1="245" y1="130" x2="245" y2="105" stroke="#5a8840" stroke-width="1.2"/>
+  <ellipse cx="245" cy="103" rx="7" ry="4.5" fill="#6a9850"/>
+  <ellipse cx="248" cy="114" rx="5" ry="3" fill="#f8c018"/>
+  <line x1="300" y1="130" x2="300" y2="108" stroke="#5a8840" stroke-width="1.2"/>
+  <ellipse cx="300" cy="106" rx="7" ry="4.5" fill="#6a9850"/>
+  <ellipse cx="296" cy="116" rx="5" ry="3" fill="#e84828"/>
+  <line x1="335" y1="130" x2="335" y2="108" stroke="#5a8840" stroke-width="1.2"/>
+  <ellipse cx="335" cy="106" rx="7" ry="4.5" fill="#6a9850"/>
+  <ellipse cx="338" cy="118" rx="5" ry="3" fill="#f07820"/>
+  <!-- trees -->
+  <ellipse cx="60" cy="94" rx="14" ry="20" fill="#4a7830"/>
+  <rect x="58" y="112" width="4" height="14" fill="#3a5820"/>
+  <ellipse cx="460" cy="88" rx="16" ry="22" fill="#5a8840"/>
+  <rect x="458" y="108" width="4" height="18" fill="#3a5820"/>
+  <ellipse cx="498" cy="95" rx="11" ry="16" fill="#4a6830"/>
+  <!-- sun rays -->
+  <circle cx="480" cy="28" r="18" fill="#f8d860" opacity="0.55"/>
+  <circle cx="480" cy="28" r="10" fill="#f8e060" opacity="0.7"/>
+  <!-- BonBonVita sign on greenhouse -->
+  <rect x="220" y="64" width="100" height="16" fill="white" opacity="0.6" rx="2"/>
+  <text x="270" y="75" text-anchor="middle" font-family="'Playfair Display',serif" font-style="italic" font-size="9" fill="#3a5820">BonBonVita</text>
+</svg>
+
+<!-- ── CHAPTER II: 慢功夫 ── -->
+<div class="sec sec-cream">
+  <div class="chap-no">Chapitre II · 种植哲学</div>
+  <div class="chap-title-en">La Lenteur<br>Comme Valeur</div>
+  <div class="chap-title-cn">慢，是一种价值观</div>
+
+  <div class="lead">
+    我们把很多"慢功夫"放进了种植过程。<br>
+    好的味道，应该来自自然，而不是修饰。
+  </div>
+
+  <p class="body">
+    光照够不够、空气是否干净、水分是否平衡，都会写在果实里。于是我们选择了四件事：
+  </p>
+
+  <div class="feature-grid">
+    <div class="feature-card">
+      <div class="feature-card-no">I</div>
+      <div class="feature-card-title">自然阳光</div>
+      <div class="feature-card-body">用真实的云南高原日照陪伴生长，而非人工补光</div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-card-no">II</div>
+      <div class="feature-card-title">直饮级水源</div>
+      <div class="feature-card-body">灌溉用水达到直接饮用级别，根系感知到洁净</div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-card-no">III</div>
+      <div class="feature-card-title">熊蜂授粉</div>
+      <div class="feature-card-body">引入熊蜂让授粉回归自然，不是最高效，却最接近本意</div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-card-no">IV</div>
+      <div class="feature-card-title">生物防治</div>
+      <div class="feature-card-body">用生物防治替代对环境的额外负担，让土地可持续</div>
+    </div>
+  </div>
+
+  <div class="ornament-row"><span class="ornament-center">❧</span></div>
+
+  <p class="body-sm">
+    我们相信，每一根彩椒都在更稳定、更安心的环境中成熟——这不是营销话术，而是种植本身应有的样子。
+  </p>
+</div>
+
+<!-- ── CHAPTER III: 两个人 ── -->
+<div class="sec sec-sage">
+  <div class="chap-no">Chapitre III · 创始人</div>
+  <div class="chap-title-en">Deux Jeunes,<br>Une Ferme</div>
+  <div class="chap-title-cn">两个95后，和一座农场</div>
+
+  <div class="lead">
+    农业，为什么不可以年轻一点、<br>
+    科技一点、审美一点、温暖一点？
+  </div>
+
+  <!-- Portrait illustration: two silhouettes in greenhouse -->
+  <svg width="100%" viewBox="0 0 452 110" style="display:block;margin:0 0 24px;">
+    <rect width="452" height="110" fill="#e4eed8" rx="4"/>
+    <!-- ground -->
+    <rect x="0" y="80" width="452" height="30" fill="#c8d8a0"/>
+    <!-- background hills -->
+    <ellipse cx="100" cy="80" rx="130" ry="40" fill="#c0d498"/>
+    <ellipse cx="360" cy="80" rx="130" ry="38" fill="#b8cc90"/>
+    <!-- greenhouse frame hint -->
+    <rect x="150" y="20" width="152" height="60" fill="rgba(200,234,244,0.45)" stroke="#90b8c0" stroke-width="0.7"/>
+    <path d="M150 20 L226 4 L302 20" fill="rgba(180,220,234,0.4)" stroke="#90b8c0" stroke-width="0.7"/>
+    <!-- person left -->
+    <circle cx="198" cy="46" r="9" fill="#d4a870"/>
+    <rect x="191" y="55" width="14" height="24" fill="#4a6830" rx="3"/>
+    <line x1="191" y1="62" x2="182" y2="72" stroke="#4a6830" stroke-width="3" stroke-linecap="round"/>
+    <line x1="205" y1="62" x2="214" y2="68" stroke="#4a6830" stroke-width="3" stroke-linecap="round"/>
+    <line x1="194" y1="79" x2="190" y2="92" stroke="#3a2c14" stroke-width="3" stroke-linecap="round"/>
+    <line x1="202" y1="79" x2="206" y2="92" stroke="#3a2c14" stroke-width="3" stroke-linecap="round"/>
+    <!-- person right -->
+    <circle cx="254" cy="44" r="9" fill="#d4a870"/>
+    <rect x="247" y="53" width="14" height="24" fill="#5a8840" rx="3"/>
+    <line x1="247" y1="60" x2="238" y2="70" stroke="#5a8840" stroke-width="3" stroke-linecap="round"/>
+    <line x1="261" y1="60" x2="270" y2="66" stroke="#5a8840" stroke-width="3" stroke-linecap="round"/>
+    <line x1="250" y1="77" x2="246" y2="90" stroke="#3a2c14" stroke-width="3" stroke-linecap="round"/>
+    <line x1="258" y1="77" x2="262" y2="90" stroke="#3a2c14" stroke-width="3" stroke-linecap="round"/>
+    <!-- pepper in hand -->
+    <ellipse cx="270" cy="66" rx="5" ry="3" fill="#e84828" transform="rotate(-30 270 66)"/>
+    <!-- sunshine rays -->
+    <circle cx="400" cy="22" r="14" fill="#f8d860" opacity="0.5"/>
+    <circle cx="400" cy="22" r="8" fill="#f8e060" opacity="0.65"/>
+    <text x="226" y="100" text-anchor="middle" font-family="'Playfair Display',serif" font-style="italic" font-size="9" fill="#4a6830">Yuxi, Yunnan · 2024</text>
+  </svg>
+
+  <p class="body">
+    BonBonVita背后，是两个相信「农业可以很美」的年轻人的一次认真尝试。我们想做一件事：把农产品重新带回生活。不是被放在厨房角落等待处理，而是真正成为现代生活的一部分。
+  </p>
+
+  <div class="tag-row">
+    <span class="tag">95后农人</span>
+    <span class="tag">高原种植</span>
+    <span class="tag">科技农业</span>
+    <span class="tag">可持续</span>
+  </div>
+</div>
+
+<!-- ── CHAPTER IV: 生活方式 ── -->
+<div class="sec sec-parchment">
+  <div class="chap-no">Chapitre IV · 生活方式</div>
+  <div class="chap-title-en">Une Légèreté<br>au Quotidien</div>
+  <div class="chap-title-cn">一种轻盈的日常方式</div>
+
+  <div class="lead">
+    它不只是蔬菜，<br>
+    更像是生活里一份简单的答案。
+  </div>
+
+  <div class="life-row">
+    <div class="life-cell">
+      <div class="life-cell-icon">☀</div>
+      <div class="life-cell-text">办公室下午<br>加餐时光</div>
+    </div>
+    <div class="life-cell">
+      <div class="life-cell-icon">◎</div>
+      <div class="life-cell-text">健身后低负担<br>能量补给</div>
+    </div>
+    <div class="life-cell">
+      <div class="life-cell-icon">✦</div>
+      <div class="life-cell-text">露营野餐里<br>那抹颜色</div>
+    </div>
+    <div class="life-cell">
+      <div class="life-cell-icon">◇</div>
+      <div class="life-cell-text">忙碌某天<br>顺手的新鲜</div>
+    </div>
+  </div>
+
+  <div class="inline-rule"></div>
+
+  <!-- Pepper illustration: cross-section beauty -->
+  <svg width="100%" viewBox="0 0 452 100" style="display:block;margin:0 0 24px;">
+    <rect width="452" height="100" fill="#f8f4ea" rx="4"/>
+    <!-- red pepper whole -->
+    <ellipse cx="100" cy="52" rx="28" ry="42" fill="#e84020" opacity="0.9" transform="rotate(-15 100 52)"/>
+    <ellipse cx="102" cy="52" rx="20" ry="34" fill="#f05030" opacity="0.5" transform="rotate(-15 102 52)"/>
+    <path d="M100 12 Q106 4 112 8" fill="none" stroke="#3a6020" stroke-width="2" stroke-linecap="round"/>
+    <path d="M100 12 Q90 2 86 6" fill="none" stroke="#3a6020" stroke-width="1.5" stroke-linecap="round"/>
+    <!-- yellow pepper whole -->
+    <ellipse cx="180" cy="50" rx="26" ry="40" fill="#f0c020" opacity="0.9" transform="rotate(8 180 50)"/>
+    <ellipse cx="182" cy="50" rx="18" ry="30" fill="#f8d840" opacity="0.45" transform="rotate(8 182 50)"/>
+    <path d="M180 12 Q185 3 192 7" fill="none" stroke="#3a6020" stroke-width="2" stroke-linecap="round"/>
+    <!-- orange pepper cross-section -->
+    <ellipse cx="270" cy="52" rx="38" ry="38" fill="#f87820" opacity="0.85"/>
+    <ellipse cx="270" cy="52" rx="30" ry="30" fill="#ffa840" opacity="0.5"/>
+    <ellipse cx="270" cy="52" rx="18" ry="18" fill="#ffe090" opacity="0.5"/>
+    <line x1="270" y1="22" x2="270" y2="82" stroke="#f06010" stroke-width="0.8" opacity="0.4"/>
+    <line x1="240" y1="52" x2="300" y2="52" stroke="#f06010" stroke-width="0.8" opacity="0.4"/>
+    <text x="270" y="56" text-anchor="middle" font-family="'Playfair Display',serif" font-style="italic" font-size="8" fill="#a05010" opacity="0.6">切面</text>
+    <!-- small pepper slices -->
+    <ellipse cx="355" cy="36" rx="10" ry="16" fill="#e84020" opacity="0.7" transform="rotate(20 355 36)"/>
+    <ellipse cx="378" cy="44" rx="9" ry="14" fill="#f0c020" opacity="0.7" transform="rotate(-15 378 44)"/>
+    <ellipse cx="400" cy="34" rx="9" ry="14" fill="#f87820" opacity="0.7" transform="rotate(10 400 34)"/>
+    <ellipse cx="422" cy="48" rx="8" ry="13" fill="#e84020" opacity="0.6" transform="rotate(-20 422 48)"/>
+    <text x="388" y="82" text-anchor="middle" font-family="'Playfair Display',serif" font-style="italic" font-size="9" fill="#9c8850" opacity="0.7">Sweet Palermo</text>
+  </svg>
+
+  <p class="body">
+    快节奏生活里，人们越来越关心健康，却也越来越疲惫：怕糖、怕油、怕添加，也怕自己没有时间认真照顾身体。
+  </p>
+
+  <div class="scene-text">
+    皮薄 · 汁水足 · 甜脆清爽<br>
+    天然富含维生素与膳食纤维<br>
+    洗净即食，鲜食很好，烤炒煎拌也很好
+  </div>
+
+  <p class="body">
+    它不试图改变生活，只想让健康这件事，变得轻松一些。
+  </p>
+</div>
+
+<!-- ── CHAPTER V: 动人之处 ── -->
+<div class="sec sec-cream">
+  <div class="chap-no">Chapitre V · 我们想分享的</div>
+  <div class="chap-title-en">Ce Qui Nous<br>Émeut Vraiment</div>
+  <div class="chap-title-cn">农业最动人的地方</div>
+
+  <div class="lead">
+    不是产量，<br>
+    而是人与自然仍愿意彼此信任。
+  </div>
+
+  <!-- Poetic list with vertical line -->
+  <div style="border-left:1px solid rgba(156,136,80,0.3);padding-left:20px;margin:20px 0;">
+    <p class="body-sm" style="margin-bottom:16px;">清晨温室里的第一束光 —</p>
+    <p class="body-sm" style="margin-bottom:16px;">成熟后被摘下时的颜色 —</p>
+    <p class="body-sm" style="margin-bottom:16px;">冷链出发前仍带着温度的果实 —</p>
+    <p class="body-sm" style="margin-bottom:0;">每一个认真生活的人，打开包装时的小小惊喜 —</p>
+  </div>
+
+  <div class="pull-quote" style="font-size:17px;">
+    原来一根彩椒，<br>
+    也可以承载生活的美好。
+  </div>
+
+  <p class="body">
+    BonBonVita，想做的从来不只是卖彩椒。而是把来自云南高原的阳光、新鲜与安心，送进更多人平凡而美好的日常。
+  </p>
+</div>
+
+<!-- ── PAPER TEXTURE FOOTER ── -->
+<div class="torn-edge"></div>
+
+<div class="paper-footer">
+  <div class="paper-footer-content">
+
+    <!-- Parting illustration: pepper with sun rays -->
+    <svg width="90" height="90" viewBox="0 0 90 90" style="display:block;margin:0 auto 28px;">
+      <!-- sun rays -->
+      <circle cx="45" cy="45" r="32" fill="#f8f0d0" opacity="0.6"/>
+      <circle cx="45" cy="45" r="20" fill="#f8e860" opacity="0.35"/>
+      <!-- pepper -->
+      <ellipse cx="45" cy="52" rx="14" ry="26" fill="#e84020" opacity="0.9" transform="rotate(-5 45 52)"/>
+      <ellipse cx="46" cy="52" rx="9" ry="18" fill="#f05030" opacity="0.4" transform="rotate(-5 46 52)"/>
+      <path d="M45 28 Q50 20 56 23" fill="none" stroke="#3a6020" stroke-width="2" stroke-linecap="round"/>
+      <path d="M45 28 Q37 19 33 23" fill="none" stroke="#3a6020" stroke-width="1.5" stroke-linecap="round"/>
+      <!-- small leaves -->
+      <ellipse cx="56" cy="23" rx="5" ry="3" fill="#5a8840" transform="rotate(30 56 23)" opacity="0.9"/>
+      <ellipse cx="33" cy="23" rx="5" ry="3" fill="#5a8840" transform="rotate(-30 33 23)" opacity="0.9"/>
+    </svg>
+
+    <div class="footer-title">Bienvenue chez<br>BonBonVita</div>
+    <div class="footer-cn">欢迎来到我们的故事</div>
+
+    <div class="footer-body">
+      这是我们公众号的第一篇文章。<br>
+      以后，我们会在这里分享关于土地、<br>
+      关于食物、关于健康生活，<br>
+      也关于每一根彩椒从生长到餐桌的故事。<br><br>
+      <em>愿你每天，都能吃到一点自然的甜。</em>
+    </div>
+
+    <div class="footer-rule"></div>
+    <div class="footer-sig">— BonBonVita 甜甜维他</div>
+    <div class="footer-loc">Yuxi · Yunnan · Since 2024</div>
+  </div>
+</div>
+
+</div>
